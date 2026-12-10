@@ -3,12 +3,13 @@ package com.tiagomarks.cardgame.card;
 public enum Modifier {
     MINUS_2(ModifierType.SUBTRACT, 2),
     MINUS_4(ModifierType.SUBTRACT, 4),
-    MINUS_5(ModifierType.SUBTRACT, 5),
+    MINUS_6(ModifierType.SUBTRACT, 6),
     MINUS_8(ModifierType.SUBTRACT, 8),
-    MINUS_20(ModifierType.SUBTRACT, 20),
+    MINUS_10(ModifierType.SUBTRACT, 10),
     DIVIDE_2(ModifierType.DIVIDE, 2),
     TIMES_2(ModifierType.MULTIPLY, 2),
     PLUS_2(ModifierType.ADD, 2),
+    PLUS_4(ModifierType.ADD, 4),
     PLUS_6(ModifierType.ADD, 6),
     PLUS_8(ModifierType.ADD, 8),
     PLUS_10(ModifierType.ADD, 10);
