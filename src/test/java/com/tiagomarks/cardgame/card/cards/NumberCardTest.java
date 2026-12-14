@@ -7,7 +7,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
 
-import com.tiagomarks.cardgame.card.CardEffect;
+import com.tiagomarks.cardgame.card.cards.NumberEffect;
 
 class NumberCardTest {
 
@@ -32,8 +32,8 @@ class NumberCardTest {
 
     @Test
     void cardWithEffectExposesIt() {
-        NumberCard card = new NumberCard(5, CardEffect.FREEZE);
-        assertThat(card.cardEffectOpt()).contains(CardEffect.FREEZE);
+        NumberCard card = new NumberCard(5, NumberEffect.RESET_TO_SEVEN);
+        assertThat(card.cardEffectOpt()).contains(NumberEffect.RESET_TO_SEVEN);
     }
 
     @Test

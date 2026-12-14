@@ -2,9 +2,7 @@ package com.tiagomarks.cardgame.card.cards;
 
 import java.util.Optional;
 
-import com.tiagomarks.cardgame.card.CardEffect;
-
-public record NumberCard(int value, CardEffect cardEffect)
+public record NumberCard(int value, NumberEffect numberEffect)
         implements Card {
 
     public NumberCard {
@@ -16,7 +14,7 @@ public record NumberCard(int value, CardEffect cardEffect)
         this(value, null);
     }
 
-    public Optional<CardEffect> cardEffectOpt() {
-        return Optional.ofNullable(cardEffect);
+    public Optional<NumberEffect> cardEffectOpt() {
+        return Optional.ofNullable(numberEffect);
     }
 }

@@ -20,4 +20,12 @@ public enum ModifierSet {
     public boolean includes(Modifier modifier) {
         return modifier.isNegative() ? negatives : positives;
     }
+
+    public boolean hasPositiveMods() {
+        return this.positives;
+    }
+
+    public boolean hasNegativeeMods() {
+        return this.negatives;
+    }
 }
