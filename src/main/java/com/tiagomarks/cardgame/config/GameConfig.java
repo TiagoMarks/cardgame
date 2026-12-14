@@ -6,9 +6,13 @@ public record GameConfig(NumberRange numberRange, boolean numberEffects, ActionE
         boolean secondChance, ModifierSet modifierSet) {
 
     public GameConfig {
-        Objects.requireNonNull(numberRange);
-        Objects.requireNonNull(actionEdition);
-        Objects.requireNonNull(modifierSet);
+        Objects.requireNonNull(numberRange, "numberRange is required");
+        Objects.requireNonNull(actionEdition, "ActionEdition is required ");
+        Objects.requireNonNull(modifierSet, "ModifierSet is required");
+    }
+
+    public static GameConfig defaults() {
+        return new GameConfig(NumberRange.ZERO_TO_TWELVE, false, ActionEdition.REGULAR, true, ModifierSet.POSITIVE);
     }
 
 }
