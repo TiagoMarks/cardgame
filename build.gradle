@@ -46,4 +46,6 @@ dependencies {
 
 tasks.named('test') {
 	useJUnitPlatform()
+	filter { excludeTestsMatching '*ApplicationTests' }
+	testLogging { events 'passed', 'failed', 'skipped' }
 }

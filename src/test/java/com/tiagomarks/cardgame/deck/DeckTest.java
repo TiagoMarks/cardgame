@@ -15,9 +15,9 @@ import com.tiagomarks.cardgame.config.GameConfig;
 
 class DeckTest {
 
-    private static final long seed = 42;
+    private static final long SEED = 42;
     private final List<Card> cards = DeckFactory.create(GameConfig.defaults());
-    private final Deck deck = new Deck(cards, new Random(seed));
+    private final Deck deck = new Deck(cards, new Random(SEED));
 
     @Test
     void testDeckPilesSize() {
@@ -36,8 +36,8 @@ class DeckTest {
 
     @Test
     void testSameSeedGeneratesSameDeck() {
-        Deck sameSeedDeck1 = new Deck(cards, new Random(seed));
-        Deck sameSeedDeck2 = new Deck(cards, new Random(seed));
+        Deck sameSeedDeck1 = new Deck(cards, new Random(SEED));
+        Deck sameSeedDeck2 = new Deck(cards, new Random(SEED));
         assertThat(sameSeedDeck1.drawCard().get()).isEqualTo(sameSeedDeck2.drawCard().get());
         assertThat(sameSeedDeck1.drawPilesSize()).isEqualTo(sameSeedDeck2.drawPilesSize());
         List<Card> deck1Cards = new ArrayList<>();
@@ -56,7 +56,7 @@ class DeckTest {
     @Test
     void testEmptyDraw() {
         List<Card> cards = List.of(new NumberCard(0));
-        Deck emptyDeck = new Deck(cards, new Random(seed));
+        Deck emptyDeck = new Deck(cards, new Random(SEED));
 
         // confirm the card in in the deck
         assertThat(emptyDeck.drawPilesSize()).isEqualTo(1);
